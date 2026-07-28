@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+xgboost
+shap
+optuna
+statsmodels
+textstat
+nltk
+wordfreq
+jupyterlab
+matplotlib
+seaborn
+tqdm
